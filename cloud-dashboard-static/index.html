@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Resource Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>☁️ Cloud Resource Dashboard</h1>
+    </header>
+
+    <section id="stats">
+        <div class="card">
+            <img src="assets/cpu.png" alt="CPU Icon">
+            <h2>CPU Usage</h2>
+            <p id="cpu">--%</p>
+        </div>
+        <div class="card">
+            <img src="assets/memory.png" alt="Memory Icon">
+            <h2>Memory Usage</h2>
+            <p id="memory">--%</p>
+        </div>
+        <div class="card">
+            <img src="assets/storage.png" alt="Storage Icon">
+            <h2>Storage</h2>
+            <p id="storage">--%</p>
+        </div>
+        <div class="card">
+            <img src="assets/cost.png" alt="Cost Icon">
+            <h2>Cloud Cost</h2>
+            <p id="cost">$--/hr</p>
+        </div>
+    </section>
+
+    <section id="chart-section">
+        <canvas id="usageChart"></canvas>
+    </section>
+
+    <button id="refreshBtn">🔄 Refresh Data</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
